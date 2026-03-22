@@ -1,0 +1,7 @@
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-core>=0.2.0
+openai>=1.30.0
+python-dotenv>=1.0.0
+pytest>=8.2.0
+pytest-cov>=5.0.0
